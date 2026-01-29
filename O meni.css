@@ -1,0 +1,114 @@
+/* style.css */
+
+@font-face {
+	font-family: LeonPejic;
+	src:url(LeonPejic.ttf);
+}
+
+@font-face {
+	font-family:MainFont;
+	src: url("documents/mainfont.ttf");
+}
+
+body {
+background-image: 
+	linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.9)),
+	url("documents/background1.gif");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+margin: 100px;
+min-height: 100vh;
+}
+body{
+padding: 60px;
+font-family: MainFont;
+}
+
+p{
+	height: auto;
+	color: white;
+	font-size: 20px;
+	text-align: center;
+}
+
+mark {
+	background: red;
+}
+
+h1{
+	font-size:50px;
+	text-align: center;
+	color: white;
+	margin-top: -50px;
+}
+
+h3{
+	text-align: center;
+	color: white;
+	margin-top: -20px;
+}
+
+h2{
+	text-align: center;
+	color: white;
+}
+
+.nav {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+	font-size:20px;
+}
+
+.nav li {
+  margin-right: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.my-link {
+  background-color: rgba(0,0,0,0.6);
+  padding: 5px 30px;
+  text-decoration: none;
+  color: black;
+  border-radius: 8px;
+}
+
+.pics {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	width: 150px;
+}
+
+a{
+	color: white;
+}
+
+.silk{
+	width: auto;
+	height: 200px;
+	border-radius: 5px;
+	border: 2px solid white;
+}
+
+.one{
+	width: auto;
+	height: 200px;
+	border-radius: 5px;
+	border: 2px solid white;
+}
+
+.cub{
+	width: auto;
+	height: 200px;
+	border-radius: 5px;
+	border: 2px solid white;
+}
